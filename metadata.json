@@ -1,0 +1,6 @@
+{
+  "name": "Attribution Lab",
+  "description": "An interactive audio forensics and evidence workspace for investigating whether music is AI-generated, human-created, or a hybrid.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
